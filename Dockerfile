@@ -2,7 +2,7 @@ ARG BASE_IMAGE_TAG=jammy
 
 FROM ghcr.io/linuxserver/baseimage-rdesktop-web:$BASE_IMAGE_TAG
 # renovate: suite=jammy depName=nextcloud-desktop
-ARG NEXTCLOUD_DESKTOP_VERSION=35.0.3-20261105.104446.809fadb791-1.0~jammy1
+ARG NEXTCLOUD_DESKTOP_VERSION=35.0.5-20261201.062753.ff17eae151-1.0~jammy1
 
 LABEL maintainer="dangmai"
 
